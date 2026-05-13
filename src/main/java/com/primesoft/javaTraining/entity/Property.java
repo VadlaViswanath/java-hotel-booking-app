@@ -26,8 +26,7 @@ public class Property {
     @JsonIgnore
     private List<Booking> bookings;
 
-    @OneToMany(mappedBy = "property")
-    @JsonIgnore
+    @OneToMany(mappedBy = "property", fetch = FetchType.EAGER)
     private List<Review> reviews;
 
 }
